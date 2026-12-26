@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rania Heider | Content Creator</title>
+<meta name="description" content="رانيا حيدر — Content Creator & Social Media Specialist">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@600;700;800&family=Readex+Pro:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#17143a;--blue:#2f4bff;--coral:#ff4d6d;--yellow:#ffd23f;--mint:#b8f2e6;--bg:#f7f8ff;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+html{overflow-x:clip}
+body{font-family:'Readex Pro',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.75;overflow-x:hidden}
+h1,h2,h3,.disp{font-family:'Baloo Bhaijaan 2','Readex Pro',sans-serif;line-height:1.3}
+h1{font-size:clamp(2.4rem,7vw,4.6rem);font-weight:800}
+h2{font-size:clamp(1.9rem,4.5vw,3rem);font-weight:800;margin-bottom:8px}
+h3{font-size:1.35rem}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.wrap{max-width:1080px;margin:auto;padding:0 18px}
+section{padding:72px 0}
+.sub{max-width:62ch;margin-bottom:28px}
+nav{position:sticky;top:0;z-index:20;background:var(--white);border-bottom:2px solid var(--ink)}
+nav .wrap{display:flex;gap:14px;align-items:center;justify-content:space-between;min-height:62px}
+.logo{font-size:1.4rem;font-weight:800;text-decoration:none;white-space:nowrap}
+.links{display:flex;gap:16px;overflow-x:auto;font-size:.92rem;white-space:nowrap;scrollbar-width:none}
+.links a{text-decoration:none}.links a:hover{color:var(--blue)}
+button{font:inherit;cursor:pointer;color:var(--ink)}
+.btn{display:inline-block;border:2px solid var(--ink);border-radius:40px;padding:9px 20px;font-weight:600;text-decoration:none;background:var(--white);box-shadow:4px 4px 0 var(--ink);transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.btn.coral{background:var(--coral)}.btn.yellow{background:var(--yellow)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+.chip{border:2px solid var(--ink);background:var(--white);border-radius:30px;padding:6px 16px}
+.chip[aria-pressed=true]{background:var(--ink);color:#fff}
+.hero{padding:48px 0 64px;position:relative}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero p{font-size:1.12rem;margin:14px 0 26px;max-width:52ch}
+.row{display:flex;gap:14px;flex-wrap:wrap}
+.lab{background:var(--blue);color:#fff;border:2px solid var(--ink);border-radius:28px;padding:22px;box-shadow:10px 10px 0 var(--ink);transition:background .35s,color .35s;position:relative}
+.lab.sales{background:var(--yellow);color:var(--ink)}
+.switch{display:grid;grid-template-columns:1fr 1fr;background:#fff;border:2px solid var(--ink);border-radius:40px;padding:4px;margin-bottom:18px}
+.switch button{border:0;background:none;border-radius:30px;padding:8px}
+.switch button[aria-pressed=true]{background:var(--coral);font-weight:600}
+.hook{font-size:clamp(1.5rem,3vw,2rem);font-weight:700;min-height:5.4em;display:flex;align-items:center}
+.hook span{animation:pop .45s cubic-bezier(.2,1.6,.4,1)}
+@keyframes pop{from{opacity:0;transform:scale(.8) rotate(-3deg)}}
+.why{font-size:.94rem;margin-bottom:16px;min-height:3.6em}
+.sticker{position:absolute;background:var(--mint);color:var(--ink);border:2px solid var(--ink);border-radius:14px;padding:4px 14px;font-weight:600;animation:bob 3s ease-in-out infinite}
+.sticker.a{top:-20px;inset-inline-end:18px}
+@keyframes bob{50%{transform:translateY(-8px) rotate(3deg)}}
+.tape{background:var(--coral);border-block:2px solid var(--ink);overflow:hidden;direction:ltr;transform:rotate(-1.2deg);width:104%;margin-inline:-2%}
+.tape div{display:flex;width:max-content;animation:run 38s linear infinite}
+.tape:hover div{animation-play-state:paused}
+.tape b{padding:10px 26px;font-size:1.15rem;white-space:nowrap}
+@keyframes run{to{transform:translateX(-50%)}}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:34px}
+.stat{border:2px solid var(--ink);border-radius:22px;padding:18px;background:var(--mint)}
+.stat:nth-child(2){background:var(--yellow)}.stat:nth-child(3){background:#ffd0d9}
+.stat strong{display:block;font-size:clamp(2rem,5vw,3.2rem);line-height:1.2}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:var(--white);border:2px solid var(--ink);border-radius:20px;padding:20px}
+.card h3{margin-bottom:6px}
+.band{background:var(--white);border-block:2px solid var(--ink)}
+.work{display:grid;grid-template-columns:1.25fr .75fr;gap:22px;align-items:start}
+.post{background:var(--white);border:2px solid var(--ink);border-radius:20px;padding:22px;box-shadow:8px 8px 0 var(--blue);white-space:pre-line;direction:rtl;text-align:right}
+.note{border-inline-start:6px solid var(--coral);padding:4px 14px;margin-bottom:16px}
+.note h3{font-size:1.1rem}
+.game{background:var(--ink);color:#fff;border-radius:26px;padding:26px;margin-top:40px}
+.game label{display:flex;gap:12px;align-items:center;padding:10px 0;border-bottom:1px solid #ffffff30;cursor:pointer}
+.game input{width:22px;height:22px;accent-color:var(--yellow);flex:none}
+.game output{display:block;margin-top:16px;color:var(--yellow);font-weight:600;min-height:3.4em}
+.tag{display:inline-block;background:var(--yellow);border:2px solid var(--ink);border-radius:10px;padding:2px 12px;font-weight:600;color:var(--ink)}
+.hooks{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
+.hk{background:var(--white);border:2px solid var(--ink);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:10px;justify-content:space-between}
+.hk p{font-size:1.2rem;font-weight:700;line-height:1.6}
+.hk small{display:flex;justify-content:space-between;gap:8px;align-items:center}
+.hk button{border:2px solid var(--ink);background:var(--mint);border-radius:20px;padding:2px 14px}
+.bars{display:flex;border:2px solid var(--ink);border-radius:16px;overflow:hidden;margin:18px 0}
+.bars button{border:0;padding:16px 4px;font-weight:600;min-width:0}
+.bars button[aria-pressed=true]{box-shadow:inset 0 -7px 0 var(--ink)}
+.panel{background:var(--white);border:2px solid var(--ink);border-radius:18px;padding:20px;margin-bottom:34px}
+.days{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-bottom:16px}
+.day{border:2px solid var(--ink);border-radius:14px;padding:10px 6px;background:var(--white);min-height:92px}
+.day b{display:block}.day span{font-size:.8rem}
+.day.reach{background:#dfe3ff}.day.trust{background:var(--mint)}.day.sell{background:var(--yellow)}
+.day[aria-pressed=true]{box-shadow:0 6px 0 var(--coral);transform:translateY(-4px)}
+.scroll{overflow-x:auto}
+table{width:100%;border-collapse:collapse;background:var(--white);border:2px solid var(--ink);margin-bottom:34px}
+th,td{border:1px solid #17143a40;padding:10px 12px;text-align:start;vertical-align:top}
+th{background:var(--ink);color:#fff;font-weight:600}
+.time{display:grid;gap:14px}
+.job{display:grid;grid-template-columns:150px 1fr;gap:16px;background:var(--white);border:2px solid var(--ink);border-radius:18px;padding:18px}
+.job time{font-weight:600;color:var(--blue)}
+footer{background:var(--blue);color:#fff;border-top:2px solid var(--ink);padding:70px 0 40px;text-align:center}
+footer .btn{color:var(--ink)}
+footer .row{justify-content:center;margin-top:24px}
+.bit{position:fixed;width:10px;height:14px;z-index:30;pointer-events:none;animation:fly .9s ease-out forwards}
+@keyframes fly{to{transform:translate(var(--x),var(--y)) rotate(500deg);opacity:0}}
+@media(max-width:820px){.hero .wrap,.work{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.job{grid-template-columns:1fr;gap:4px}.days{grid-template-columns:repeat(2,1fr)}section{padding:54px 0}.links{font-size:.85rem;order:3;width:100%;padding-bottom:8px;justify-content:space-between;gap:8px}nav .wrap{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important;scroll-behavior:auto!important}.tape div{width:auto;flex-wrap:wrap}}
+</style>
+</head>
+<body>
+<div id="app"></div>
+<script>
+let L='ar',mode=0,hi=0,filter='all',work=0,pillar=0,week=0,day=0;
+const t=(a,e)=>L==='ar'?a:e, p=x=>x[L==='ar'?0:1];
+
+/* hero hook lab */
+const lab=[[
+ [["إعلانك مش وحش… أول ٣ ثواني هي اللي وحشة","Your ad isn't bad. Its first 3 seconds are."],["بيوقف السكرول لأنه بيعاكس التوقع","Stops the scroll by flipping an expectation"]],
+ [["ليه السمك بيعيش في المية؟ وليه الـ HR بيسألك كده أصلًا؟","Why do fish live in water? And why does HR even ask you that?"],["موقف كلنا عشناه فبيتعمله شير","A shared experience people pass on"]],
+ [["عارف أبطال مارفل بيطيروا إزاي؟","Ever wondered how Marvel heroes fly?"],["سؤال فضولي بيخليك تكمل للآخر","A curiosity gap that keeps you watching"]]
+],[
+ [["بتصرف على الإعلانات والرسايل بتيجي تسأل «بكام؟» وتختفي؟","Paying for ads, and every lead asks the price then vanishes?"],["بيخاطب مشكلة صاحب البيزنس اللي هيدفع","Names the pain of the person who pays"]],
+ [["ليزر في البيت من غير ما جلدك يتحرق؟ خلّيني أقولك إزاي","Home laser without burning your skin? Here's how."],["بيرد على الخوف اللي مانع الشرا","Answers the fear that blocks the purchase"]],
+ [["كورس في ٧ سيشنز، وأول سيشن الجمعة. مستني إيه؟","7 sessions, starting Friday. What are you waiting for?"],["عرض واضح وميعاد يحرك القرار","A clear offer with a date that moves people"]]
+]];
+
+/* real work */
+const works=[
+{n:["كورس HR","HR course"],post:`👩‍💻 طبعًا كلنا اتعرضنا لأسئلة الـ HR الغريبة دية زي ارسم مثلث بأربع أضلاع واقنعني أن احنا عايشين دلوقتي، ويا ترى لية السمك يعيش فى الماء ولية الإثنين قبل الثلاثاء، وأكيد انت بتكون عايز توضح انك جاي تعمل مقابلة للشغل مش جاي تحل فوازير رمضان !!
+
+بيبقى عندك سؤال اللي هو لية ؟! لية الاسئلة ملهاش علاقة بالشغل أصلًا؟!!
+أحب اقولك إنهم بيشوفوا تصرفك هيبقى ازاي عن طريق لغة جسدك.
+
+وعشان كدا احنا جايينلك بـ كورس الـ HR المجاني:
+🔸 التخطيط الاستراتيجى
+🔸 التوظيف وهيكل الاجور
+🔸 تقييم الأداء
+🔸 التشجيع و التحفيز
+
+لتحاول حتى يُصيبك نصيبك 💞
+#TNY_للآخر_معاك`,
+a:[[["الهوك","Hook"],["موقف مضحك ومألوف: أسئلة الإنترفيو الغريبة","A funny, familiar moment: odd interview questions"]],[["البناء","Build"],["فضول ← إجابة سريعة ← الكورس هو الحل","Curiosity → quick answer → the course as solution"]],[["الدعوة للفعل","Call to action"],["خطوات اشتراك مرقمة تزود التفاعل والمتابعة","Numbered sign-up steps that drive engagement"]]]},
+{n:["كورس Photoshop","Photoshop course"],post:`⚡ عارف الأبطال الخارقين بتوع مارڤل والأفلام بتاعتهم؟
+أكيد فى مرة تساءلت ازاي بيطيروا، طب ازاي بيخلقوا عالم جديد زي أسجارد "عالم ثور ولوكي".
+
+⚡ دايمًا بتشوف صور من كتر ما هي حقيقة مبتصدقش انها متركبة عن طريق الـ Photoshop.
+
+الفوتوشوب عالم كبير ويستحق فعلًا إنك تدخل جواه وتجازف بيه وتتعلمه، وعشان كدا جينالك بكورس فوتوشوب للمبتدئين.
+
+🔸 الكورس 7 سيشن
+🔸 كل يوم جمعة وثلاثاء، الساعة 9 مساءًا
+🔸 live in google meet
+
+#TNY_للآخر_معاك`,
+a:[[["الهوك","Hook"],["تريند وثقافة شعبية: عالم مارفل","Pop culture: the Marvel universe"]],[["الربط","Bridge"],["من الدهشة في السينما لمهارة تقدر تتعلمها","From movie wonder to a skill you can learn"]],[["التفاصيل","Details"],["المواعيد في نقاط تتقري في ثانية","Schedule in bullets you read in a second"]]]},
+{n:["جهاز روكسا ليزر","Roxa laser device"],post:`عشان تعملي ليزر بدون ما جلدك يتحرق فانت محتاجة مبرد وجهاز يقرأ حرارة جسمك تلقائي ويظبط شدة الومضات، ويا سلام لو بيبرد جلدك بعد الومضة فتحسي بالانتعاش… ودية معادلة صعبة تتحقق في جهاز واحد، ومع ذلك طلع فعلًا في جهاز بيعمل كل دة: روكسا سمارت ليزر.
+
+فيه سينسور يحدد من نفسه شدة الومضة المناسبة ليكي، شغال بالتبريد، وبيطلع ومضتين في الثانية، وجاي معاه مليون ومضة.
+
+معاه شنطة للسفر، وورقة وقلم ومسطرة عشان تتابعي مواعيد جلساتك.
+
+كلمينا عشان تعرفي تفاصيل اكتر!`,
+a:[[["الهوك","Hook"],["يبدأ بالخوف الأساسي: الحرق","Opens on the main fear: burns"]],[["البيع","Selling"],["كل ميزة مترجمة لفايدة للعميلة","Every feature turned into a benefit"]],[["الدعوة للفعل","Call to action"],["رسالة مباشرة بدل سعر جاف","Invites a message instead of listing a price"]]]}
+];
+
+/* hook library */
+const types={q:["سؤال","Question"],c:["عكس المتوقع","Contrarian"],s:["قصة","Story"],u:["فضول","Curiosity"],m:["غلطة شائعة","Mistake"],n:["قائمة","List"]};
+const hooks=[["q","بتعمل Boost للبوست وتقول عملت إعلان؟"],["q","إمتى آخر مرة المحتوى بتاعك جابلك عميل؟"],["c","متزودش ميزانية الإعلان دلوقتي"],["c","الفولورز الكتير مش معناها مبيعات"],["s","صاحب براند قالي «الإعلانات مبتجيبش»، ففتحنا الرسايل سوا"],["s","في ثانوية عامة نمت قبل الامتحان بدل ما أذاكر، وده كان أصح قرار"],["u","في سطر واحد في إعلانك بيطفّش العميل"],["u","السينسور ده بيعمل حاجة مكنتيش متوقعاها من جهاز ليزر"],["m","لو بتبدأ الريلز بـ «أهلًا يا جماعة» فانت بتخسر المشاهد"],["m","بتختاري شدة الليزر بالتخمين؟"],["n","٣ حاجات اسأل عنهم قبل ما تدفع لأي ميديا باير"],["n","٥ أسئلة HR غريبة والمقصود الحقيقي من كل واحد"]];
+
+/* media buyer concept */
+const pillars=[
+[["تعليم","Teach"],40,"#dfe3ff",["يبني ثقة: أخطاء الإعلانات، إزاي تقرا الأرقام، إمتى توقف الكامبين.","Builds trust: ad mistakes, reading metrics, when to stop a campaign."]],
+[["كواليس","Behind the scenes"],25,"#b8f2e6",["يبني شخصية: يوم في حياة ميديا باير، قرارات اتاخدت وليه.","Builds the person: a media buyer's day, decisions and why."]],
+[["إثبات","Proof"],20,"#ffd23f",["يبني مصداقية: نتائج حقيقية بموافقة العميل، قبل وبعد.","Builds credibility: real results, with client consent, before and after."]],
+[["عرض","Offer"],15,"#ff4d6d",["يبيع: الخدمة لمين، وبتشمل إيه، وإزاي تحجز مكالمة.","Sells: who the service is for, what's in it, how to book a call."]]];
+const goals={reach:["انتشار","Reach"],trust:["ثقة","Trust"],sell:["مبيعات","Sales"]};
+const weeks=[["تعريف","Meet me"],["خبرة","Expertise"],["إثبات","Proof"],["عرض","Offer"]];
+const dn=[["السبت","Sat"],["الأحد","Sun"],["الاثنين","Mon"],["الأربعاء","Wed"],["الخميس","Thu"]];
+const cal=[
+[["Reel","reach","أنا بصرف فلوس الناس… ولازم أرجّعها"],["Carousel","trust","يعني إيه ميديا باير من غير مصطلحات"],["Story","trust","اسألني أي حاجة عن الإعلانات"],["Reel","reach","بوست ممول ولا Boost؟ مش نفس الحاجة"],["Post","trust","أنا بشتغل مع مين، ومبشتغلش مع مين"]],
+[["Reel","reach","متزودش الميزانية قبل ما تشوف ده"],["Carousel","trust","٥ أرقام تقراهم قبل ما تقفل الإعلان"],["Story","trust","Poll: الإعلان A ولا B؟"],["Reel","reach","بحلل إعلان براند معروف"],["Carousel","sell","Checklist قبل أول كامبين، ابعت «جاهز»"]],
+[["Reel","trust","قبل وبعد: غيّرنا إيه في الإعلان"],["Carousel","trust","Case study من التارجت للرسايل"],["Story","trust","سكرين من رأي عميل حقيقي"],["Reel","reach","أسوأ نصيحة إعلانات سمعتها"],["Post","sell","مراجعة إعلانك: محتاجين نعرف إيه"]],
+[["Reel","sell","الخدمة دي ليك لو…"],["Carousel","sell","خطوات الشغل معايا من أول مكالمة"],["Story","sell","أسئلة بتتكرر عن السعر"],["Reel","reach","كواليس يوم إطلاق كامبين"],["Post","sell","فاضل أماكن للشهر الجاي؟ احجز مكالمة"]]];
+const script=[[["٠–٣ ث","0–3s"],["وش قريب من الكاميرا + كلام كبير","Close-up + big on-screen text"],"متزودش ميزانية الإعلان دلوقتي."],[["٣–١٠ ث","3–10s"],["سكرين من Ads Manager (بيانات متغطية)","Ads Manager screen (data hidden)"],"لو الناس بتشوف ومبتضغطش، الفلوس الزيادة هتكبّر المشكلة."],[["١٠–٢٢ ث","10–22s"],["٣ كروت بتظهر ورا بعض","3 cards pop in one by one"],"بص على تلاتة: أول ٣ ثواني، نسبة الضغط، وتكلفة الرسالة."],[["٢٢–٣٠ ث","22–30s"],["إشارة على الكومنتات","Point to the comments"],"اكتب «إعلاني» وهقولك تبدأ منين."]];
+const kpis=[["reach",["مشاهدة أول ٣ ثواني، الشير، الريتش لغير المتابعين","3-second views, shares, non-follower reach"],["أغيّر الهوك وأول لقطة","Rewrite the hook and first shot"]],["trust",["السيف، مدة المشاهدة، المتابعات الجديدة","Saves, watch time, new follows"],["أعمّق القيمة وأقصر الحشو","Deepen the value, cut filler"]],["sell",["الرسايل، المكالمات المحجوزة، تكلفة العميل المحتمل","DMs, booked calls, cost per lead"],["أوضّح العرض والدعوة للفعل","Sharpen the offer and CTA"]]];
+
+const jobs=[["2025 – 2026",["Vice President — DOSS","Vice President, DOSS"],["إدارة العمليات والفرق، تنسيق اللجان لتنفيذ الإيفنتات، تدريب الفريق التنفيذي والمشاركة في الرؤية.","Ran operations and teams, coordinated committees for events, coached the executive team and shaped strategy."]],
+["2024 – 2025",["Vice Head — DOSS","Vice Head, DOSS"],["ورش تطوير للفريق وحل الخلافات وتسليم المشاريع.","Capacity-building workshops, conflict resolution and project delivery."]],
+["Student Union",["رئيسة اللجنة الفنية — هندسة القاهرة","Head of Technical Committee, CUFE"],["تخطيط وميزانية وتنفيذ معارض وإيفنتات طلابية كبيرة، والتواصل مع إدارة الكلية.","Planned, budgeted and ran large student galleries and events; liaised with faculty."]],
+["2024 – 2025",["Design Build Fly، CanSat، SatC","Design Build Fly, CanSat, SatC"],["إدارة جداول ومراحل مشاريع هندسية وسط ضغط ومواعيد صارمة.","Managed timelines and milestones on engineering projects under tight deadlines."]],
+["2022 – 2027",["هندسة طيران — جامعة القاهرة","Aerospace Engineering, Cairo University"],["ومعاها كشافة الكلية: تأقلم وإدارة أزمات.","Plus CUFE Scouts: adaptability and crisis handling."]]];
+
+const chip=(on,act,label)=>`<button class="chip" aria-pressed="${on}" data-act="${act}">${label}</button>`;
+function views(){
+const h=lab[mode][hi],w=works[work],d=cal[week][day];
+return `
+<nav><div class="wrap"><a class="logo disp" href="#top">Rania Heider</a><div class="links"><a href="#work">${t('شغلي','Work')}</a><a href="#hooks">${t('الهوكس','Hooks')}</a><a href="#plan">${t('خطة ميديا باير','Media buyer plan')}</a><a href="#exp">${t('خبرتي','Experience')}</a><a href="#contact">${t('كلمني','Contact')}</a></div><button class="chip" data-act="lang">${t('EN','عربي')}</button></div></nav>
+<header class="hero" id="top"><div class="wrap"><div>
+<h1>${t('رانيا حيدر بتوقّف السكرول','Rania Heider stops the scroll')}</h1>
+<p>${t('Content Creator و Social Media Specialist. مهندسة بتفكر بنظام وبتكتب بروح: من الفكرة للسكريبت للتنفيذ للمراجعة.','Content creator and social media specialist. An engineer who plans in systems and writes with personality: idea, script, production, review.')}</p>
+<div class="row"><a class="btn coral" href="#work">${t('شوف شغلي','See my work')}</a><a class="btn" href="#contact">${t('كلمني','Contact me')}</a></div></div>
+<div class="lab ${mode?'sales':''}"><span class="sticker a">${t('جرّب بنفسك','Try it')}</span>
+<div class="switch">${[t('عايز انتشار','I want reach'),t('عايز مبيعات','I want sales')].map((x,i)=>`<button aria-pressed="${mode===i}" data-act="mode:${i}">${x}</button>`).join('')}</div>
+<div class="hook disp" aria-live="polite"><span>${p(h[0])}</span></div><div class="why">${p(h[1])}</div>
+<button class="btn" data-act="next">${t('هوك تاني','Another hook')}</button></div></div></header>
+<div class="tape" aria-hidden="true"><div>${'<b class="disp">Content Strategy ✦ Scripts ✦ Hooks ✦ Reels ✦ Personal Branding ✦ Campaigns ✦ Podcasts ✦ AI Workflow ✦</b>'.repeat(2)}</div></div>
+
+<section id="about"><div class="wrap">
+<div class="stats"><div class="stat"><strong class="disp" dir="ltr">105K</strong>${t('مشاهدة لمجموع فيديوهات قناة يوتيوب شغالة عليها حاليًا','total views across the videos of a YouTube channel I currently run')}</div>
+<div class="stat"><strong class="disp">${t('٥ سنين','5 years')}</strong>${t('خبرة في المحتوى والأنشطة الطلابية','in content and student activities')}</div>
+<div class="stat"><strong class="disp">${t('حوالي ٢','About 2')}</strong>${t('بودكاست: كتابة وسكريبت وتصوير وإنتاج','podcasts: writing, scripting, filming, production')}</div></div>
+<h2>${t('إيه اللي بيميزني','What sets me apart')}</h2>
+<div class="cards">${[
+[["الكرياتيفيتي","Creativity"],["أفكاري من فكرتي لكتابتي لتنفيذي: إيفنتات، بودكاست، سيشنز، كامبينز.","Idea to writing to execution: events, podcasts, sessions, campaigns."]],
+[["التعلم الذاتي والسريع","Fast self-learner"],["أي أداة أو مجال جديد بتعلمه بنفسي وأطبقه.","I teach myself new tools and niches, then apply them."]],
+[["قوة الملاحظة","Sharp observation"],["بلقط المواقف اللي الناس عايشاها وأحولها لهوك.","I catch everyday moments and turn them into hooks."]],
+[["سرعة البديهة","Quick wit"],["بلحق التريند وأوظفه على البراند بسرعة.","I move on trends fast and fit them to the brand."]],
+[["شغل بالـ AI","AI workflow"],["الـ AI بيجهز الصفحات والمحتوى، وأنا بوجّه وأراجع وأقيّم.","AI drafts pages and content; I direct, review and judge."]],
+[["الأدوات","Tools"],["Canva، Photoshop، CapCut، أدوات AI","Canva, Photoshop, CapCut, AI tools"]]
+].map(c=>`<div class="card"><h3>${p(c[0])}</h3><p>${p(c[1])}</p></div>`).join('')}</div></div></section>
+
+<section class="band" id="work"><div class="wrap"><h2>${t('شغل من كتابتي','Copy I wrote')}</h2><p class="sub">${t('مقتطفات من بوستات حقيقية. اختار واحد وشوف تحليله.','Excerpts from real posts (in Arabic). Pick one to see the breakdown.')}</p>
+<div class="chips">${works.map((x,i)=>chip(work===i,'work:'+i,p(x.n))).join('')}</div>
+<div class="work"><article class="post" lang="ar">${w.post}</article><div>${w.a.map(n=>`<div class="note"><h3>${p(n[0])}</h3><p>${p(n[1])}</p></div>`).join('')}</div></div>
+<div class="game"><h2>Free Your Mind</h2><p>${t('من سكريبت جلسة عن الصحة النفسية كتبتها وقدمتها مع أحمد حمدي. بدأتها بلعبة تخلي الجمهور يشارك من أول ثانية. ارفع إيدك (علّم) لو بتحس كده:','From a mental health session script I wrote and presented with Ahmed Hamdy. It opens with a game so the audience joins from second one. Raise your hand (tick) if this is you:')}</p>
+${[["على طول تعبان ومجهد حتى لو معملتش حاجة","Always tired, even after doing nothing"],["مبقتش تلاقي سعادة في حاجات كانت بتبسطك","Things you used to enjoy don't feel the same"],["بقيت تبعد عن الناس وتنعزل أكتر","Pulling away from people"],["مودك بيقلب بسرعة ومن غير مبرر","Your mood flips fast for no clear reason"]].map(q=>`<label><input type="checkbox" class="hand">${p(q)}</label>`).join('')}
+<output id="gameout"></output></div>
+<div class="cards" style="margin-top:22px">${[
+[["ذكاء المشاعر","Emotional intelligence"],["بحث وإعداد محتوى: التعريف، المكونات الأربعة، طرق التطوير، وترشيحات كتب.","Research and content prep: definition, four components, how to improve, book picks."]],
+[["فن النقاش والإقناع","Debate and persuasion"],["إعداد محتوى عن استخدام أدوات الـ AI في التحضير للنقاش.","Content on using AI tools to prepare for a discussion."]]
+].map(c=>`<div class="card"><h3>${p(c[0])}</h3><p>${p(c[1])}</p></div>`).join('')}</div></div></section>
+
+<section id="hooks"><div class="wrap"><h2>${t('مكتبة الهوكس','Hook library')}</h2><p class="sub">${t('أمثلة تدريبية لأنواع الهوكس. اختار النوع وانسخ اللي يعجبك.','Practice examples by hook type, written in Egyptian Arabic. Filter and copy.')}</p>
+<div class="chips">${chip(filter==='all','filter:all',t('الكل','All'))}${Object.keys(types).map(k=>chip(filter===k,'filter:'+k,p(types[k]))).join('')}</div>
+<div class="hooks">${hooks.map((x,i)=>filter==='all'||filter===x[0]?`<div class="hk"><p class="disp" dir="rtl">${x[1]}</p><small>${p(types[x[0]])}<button data-act="copy:${i}">${t('انسخ','Copy')}</button></small></div>`:'').join('')}</div></div></section>
+
+<section class="band" id="plan"><div class="wrap"><span class="tag">Concept</span><h2>${t('لو هستلم صفحة ميديا باير','If I ran a media buyer\'s page')}</h2>
+<p class="sub">${t('مشروع تصوّري مش لعميل حقيقي. الهدف: أصحاب البيزنس يبعتوا رسايل. الجمهور: ناس بتصرف على الإعلانات ومش شايفة عائد.','A concept, not a real client. Goal: DMs from business owners. Audience: people spending on ads without seeing a return.')}</p>
+<h3>${t('أعمدة المحتوى','Content pillars')}</h3>
+<div class="bars">${pillars.map((x,i)=>`<button style="flex:${x[1]};background:${x[2]}" aria-label="${p(x[0])} ${x[1]}%" aria-pressed="${pillar===i}" data-act="pillar:${i}">${x[1]}%</button>`).join('')}</div>
+<div class="panel" aria-live="polite"><h3>${p(pillars[pillar][0])}</h3><p>${p(pillars[pillar][3])}</p></div>
+<h3>${t('Content Calendar لشهر','One-month content calendar')}</h3><p class="sub">${t('٥ قطع في الأسبوع وستوريز يومية. دوس على أي يوم.','5 pieces a week plus daily stories. Tap any day.')}</p>
+<div class="chips">${weeks.map((x,i)=>chip(week===i,'week:'+i,t('أسبوع ','Week ')+(i+1)+': '+p(x))).join('')}</div>
+<div class="days">${cal[week].map((x,i)=>`<button class="day ${x[1]}" aria-pressed="${day===i}" data-act="day:${i}"><b>${p(dn[i])}</b><span>${x[0]}<br>${p(goals[x[1]])}</span></button>`).join('')}</div>
+<div class="panel" aria-live="polite"><b>${d[0]} | ${p(goals[d[1]])}</b><p class="disp" dir="rtl" style="font-size:1.4rem">${d[2]}</p></div>
+<h3>${t('سكريبت ريل ٣٠ ثانية','30-second reel script')}</h3>
+<div class="scroll"><table><tr><th>${t('الوقت','Time')}</th><th>${t('المشهد','Shot')}</th><th>${t('الكلام','Voice-over')}</th></tr>${script.map(r=>`<tr><td>${p(r[0])}</td><td>${p(r[1])}</td><td dir="rtl">${r[2]}</td></tr>`).join('')}</table></div>
+<h3>${t('انتشار ولا مبيعات؟ كل واحد بقياسه','Reach or sales? Each has its own measure')}</h3>
+<div class="scroll"><table><tr><th>${t('الهدف','Goal')}</th><th>${t('بقيس إيه','What I measure')}</th><th>${t('لو ضعيف','If it\'s weak')}</th></tr>${kpis.map(k=>`<tr><td>${p(goals[k[0]])}</td><td>${p(k[1])}</td><td>${p(k[2])}</td></tr>`).join('')}</table></div></div></section>
+
+<section id="exp"><div class="wrap"><h2>${t('خبرتي','Experience')}</h2><p class="sub">${t('القيادة والأنشطة اللي علمتني الالتزام بالمواعيد وتحمل المسؤولية.','Leadership and activities that taught me deadlines and ownership.')}</p>
+<div class="time">${jobs.map(j=>`<div class="job"><time dir="ltr">${j[0]}</time><div><h3>${p(j[1])}</h3><p>${p(j[2])}</p></div></div>`).join('')}</div></div></section>
+
+<footer id="contact"><div class="wrap"><h2>${t('عندك صفحة محتاجة أفكار؟','Got a page that needs ideas?')}</h2><p>${t('ابعتلي وخلينا نبدأ.','Send me a message and let\'s start.')}</p>
+<div class="row"><a class="btn yellow" href="mailto:raniaheider6@gmail.com">raniaheider6@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/raniaheider" target="_blank" rel="noopener">LinkedIn</a><a class="btn" dir="ltr" href="tel:+201096836410">+20 109 683 6410</a><a class="btn coral" href="https://wa.me/201096836410" target="_blank" rel="noopener">WhatsApp</a></div></div></footer>`;
+}
+function render(){document.documentElement.lang=L;document.documentElement.dir=L==='ar'?'rtl':'ltr';document.getElementById('app').innerHTML=views();score()}
+let ticked=[];
+function score(){const b=[...document.querySelectorAll('.hand')];b.forEach((c,i)=>c.checked=!!ticked[i]);const n=ticked.filter(Boolean).length;
+document.getElementById('gameout').textContent=n>1?t('لو رفعت إيدك في أكتر من حاجة فانت في المكان الصح، دي علامات إننا مش واخدين بالنا من صحتنا النفسية. ولو مأثرة عليك، كلم حد بتثق فيه أو متخصص.','More than one hand up? You\'re in the right place: these are signs we aren\'t looking after our mental health. If it\'s weighing on you, talk to someone you trust or a professional.'):n?t('إيد واحدة مرفوعة. كمّل.','One hand up. Keep going.'):''}
+function boom(el){if(matchMedia('(prefers-reduced-motion:reduce)').matches)return;const r=el.getBoundingClientRect(),c=['#ff4d6d','#ffd23f','#2f4bff','#b8f2e6'];for(let i=0;i<22;i++){const s=document.createElement('i');s.className='bit';s.style.cssText=`left:${r.left+r.width/2}px;top:${r.top}px;background:${c[i%4]};--x:${Math.random()*240-120}px;--y:${Math.random()*200-150}px`;document.body.append(s);setTimeout(()=>s.remove(),900)}}
+document.addEventListener('change',e=>{if(e.target.classList.contains('hand')){ticked=[...document.querySelectorAll('.hand')].map(c=>c.checked);score()}});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-act]');if(!b)return;const [a,v]=b.dataset.act.split(':');
+if(a==='copy'){const s=hooks[v][1];(navigator.clipboard?navigator.clipboard.writeText(s):Promise.reject()).then(()=>{b.textContent=t('اتنسخ','Copied');boom(b)}).catch(()=>b.textContent=t('حدد النص وانسخه','Select and copy'));return}
+if(a==='lang')L=L==='ar'?'en':'ar';if(a==='mode'){mode=+v;hi=0}if(a==='next')hi=(hi+1)%3;if(a==='work')work=+v;if(a==='filter')filter=v;if(a==='pillar')pillar=+v;if(a==='week'){week=+v;day=0}if(a==='day')day=+v;
+const act=b.dataset.act;render();const n=document.querySelector(`[data-act="${act}"]`);if(n){n.focus({preventScroll:true});if(a==='mode'||a==='next')boom(n)}});
+render();
+</script>
+</body>
+</html>
